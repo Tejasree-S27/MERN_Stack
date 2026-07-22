@@ -1,0 +1,9 @@
+.count
+{
+    color: blueviolet;
+}
+.counting
+{
+    display: flex;
+    gap: 30px;
+}
